@@ -1,0 +1,12 @@
+/home/devendra/Documents/1my projects/wipro-capstone-project--main/auth-service/auth-service/src/main/java/com/health/auth/dto/LoginRequest.java
+/home/devendra/Documents/1my projects/wipro-capstone-project--main/auth-service/auth-service/src/main/java/com/health/auth/entity/User.java
+/home/devendra/Documents/1my projects/wipro-capstone-project--main/auth-service/auth-service/src/main/java/com/health/auth/repository/UserRepository.java
+/home/devendra/Documents/1my projects/wipro-capstone-project--main/auth-service/auth-service/src/main/java/com/health/auth/AuthServiceApplication.java
+/home/devendra/Documents/1my projects/wipro-capstone-project--main/auth-service/auth-service/src/main/java/com/health/auth/config/SwaggerConfig.java
+/home/devendra/Documents/1my projects/wipro-capstone-project--main/auth-service/auth-service/src/main/java/com/health/auth/security/JwtUtil.java
+/home/devendra/Documents/1my projects/wipro-capstone-project--main/auth-service/auth-service/src/main/java/com/health/auth/service/AuthService.java
+/home/devendra/Documents/1my projects/wipro-capstone-project--main/auth-service/auth-service/src/main/java/com/health/auth/config/SecurityConfig.java
+/home/devendra/Documents/1my projects/wipro-capstone-project--main/auth-service/auth-service/src/main/java/com/health/auth/entity/Role.java
+/home/devendra/Documents/1my projects/wipro-capstone-project--main/auth-service/auth-service/src/main/java/com/health/auth/dto/JwtResponse.java
+/home/devendra/Documents/1my projects/wipro-capstone-project--main/auth-service/auth-service/src/main/java/com/health/auth/controller/AuthController.java
+/home/devendra/Documents/1my projects/wipro-capstone-project--main/auth-service/auth-service/src/main/java/com/health/auth/dto/RegisterRequest.java
